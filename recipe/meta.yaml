@@ -1,7 +1,7 @@
 {% set name = "czifile" %}
-{% set version = "2026.12.12" %}
+{% set version = "2027.1.1" %}
 {% set python_min = "3.12" %}
-{% set sha256 = "f8ceda9418b36e9cb3ea56d71e227e33a07450ce626bd67d72b12351a0bff9cc" %}
+{% set sha256 = "a2436ff51551bd6bad5f6c9eae469f3d027ea42ec8e3c7d9968a3f096029c11a" %}
 
 package:
   name: {{ name|lower }}
